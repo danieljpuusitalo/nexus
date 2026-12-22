@@ -142,3 +142,5 @@ landing/             # Marketing site (index.html, privacy, terms, SEO pages)
 ## License
 
 [MIT](LICENSE)
+
+Author: [Daniel Uusitalo](https://danieluusitalo.com)
